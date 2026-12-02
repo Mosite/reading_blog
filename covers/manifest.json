@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "items": {
+    "isbn:9784151200878": {
+      "checkedAt": "2026-12-01T16:05:25.755Z",
+      "pageCount": null,
+      "file": null
+    },
+    "isbn:9784005002764": {
+      "checkedAt": "2026-12-02T12:57:26.466Z",
+      "pageCount": null,
+      "file": null
+    }
+  }
+}
